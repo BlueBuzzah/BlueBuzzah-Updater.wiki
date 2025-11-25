@@ -62,9 +62,10 @@ BlueBuzzah Updater is a desktop application that helps you:
 
 ---
 
-**Version:** ![Latest 
-Release](https://img.shields.io/github/v/release/BlueBuzzah/BlueBuzzah-Updater)
+**Version:** ![Latest Release](https://img.shields.io/github/v/release/BlueBuzzah/BlueBuzzah-Updater)
+
 **License:** MIT
+
 **Copyright:** © 2025 BlueBuzzah Partners
 
 [1]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/blob/main/assets/download-windows.png?raw=true
