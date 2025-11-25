@@ -60,10 +60,6 @@ BlueBuzzah Updater is a desktop application that helps you:
 - 📖 Start with the **[Getting Started](Getting-Started)** guide
 - 🐛 Found a bug? [Report it on GitHub](https://github.com/BlueBuzzah/BlueBuzzah-Updater/issues)
 
----
-
-**Version:** ![Latest Release](https://img.shields.io/github/v/release/BlueBuzzah/BlueBuzzah-Updater)
-
 **License:** MIT
 
 **Copyright:** © 2025 BlueBuzzah Partners
