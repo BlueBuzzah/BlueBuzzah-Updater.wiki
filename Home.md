@@ -9,6 +9,7 @@ This application makes it easy to update your BlueBuzzah devices with the latest
 Get the latest version for your operating system:
 
 [![Download for Windows][1]][2] [![Download for macOS][3]][4]
+
 > [!WARNING]  
 > **Windows Security Notice**
 > Windows releases are not currently code-signed. You may see a security warning on first run:
@@ -71,5 +72,4 @@ Release](https://img.shields.io/github/v/release/BlueBuzzah/BlueBuzzah-Updater)
 [1]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/blob/main/assets/download-windows.png?raw=true
 [2]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Updater_x64_en-US.msi "Download for Windows"
 [3]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/blob/main/assets/download-macos.png?raw=true
-[4]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Update
-r_universal.dmg "Download for macOS"
+[4]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Updater_universal.dmg "Download for macOS"
