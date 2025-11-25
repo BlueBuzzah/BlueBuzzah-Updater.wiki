@@ -58,7 +58,8 @@ version
     - Downloaded firmware is cached for future use
 5. Click "Next" to proceed to Device Selection
 
-💡 Tip: The updater automatically caches downloaded firmware. If you select the same version  again later, it won't need to re-download.
+> [!TIP]
+> The updater automatically caches downloaded firmware. If you select the same version  again later, it won't need to re-download.
 
 ### Step 2: Device Selection
 
@@ -88,12 +89,14 @@ What To Do
 
 3. Click "Next" to proceed to Installation
 
-⚠️ Device Not Showing Up?
-- Check USB connection
-- Verify device appears as `CIRCUITPY` or `BLUEBUZZAH` drive
-- Try unplugging and replugging the device
+> [!WARNING]
+> Device Not Showing Up?
+> - Check USB connection
+> - Verify device appears as `CIRCUITPY` or `BLUEBUZZAH` drive
+> - Try unplugging and replugging the device
 
-❓ Not sure which role to choose? See Understanding-Device-Roles for detailed guidance.
+> [!NOTE]
+> Not sure which role to choose? See Understanding-Device-Roles for detailed guidance.
 
 ### Step 3: Installation
 
@@ -183,15 +186,10 @@ Your device now has:
 
 ## Tips and Best Practices
 
-💡 Always use the latest firmware unless you have a specific reason to use an older version
-
-💡 Keep devices plugged in throughout the entire update process
-
-💡 Update both devices in a pair at the same time to ensure they're running the same firmware
-version
-
-💡 Eject safely - Always eject the `BLUEBUZZAH` drive before unplugging
-
-💡 Test after updating - Verify your device works correctly after each firmware update
-
-💡 Note your roles - Remember which physical device is PRIMARY and which is SECONDARY
+> [!TIP]
+> - Always use the latest firmware unless you have a specific reason to use an older version
+> - Keep devices plugged in throughout the entire update process
+> - Update both devices in a pair at the same time to ensure they're running the same firmware version
+> - Eject safely - Always eject the `BLUEBUZZAH` drive before unplugging
+> - Test after updating - Verify your device works correctly after each firmware update
+> - Note your roles - Remember which physical device is PRIMARY and which is SECONDARY
