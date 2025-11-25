@@ -12,6 +12,7 @@ Get the latest version for your operating system:
 
 > [!WARNING]  
 > **Windows Security Notice**
+>
 > Windows releases are not currently code-signed. You may see a security warning on first run:
 > - Click **"More info"** → **"Run anyway"** to proceed
 >
