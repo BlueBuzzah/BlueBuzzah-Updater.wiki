@@ -89,7 +89,7 @@ Before starting an update, make sure your BlueBuzzah device is properly connecte
 
 **macOS:**
 - Open **Finder**
-- Look for a volume named **CIRCUITPY**or **BLUEBUZZAH** in the sidebar
+- Look for a volume named **CIRCUITPY** or **BLUEBUZZAH** in the sidebar
 
 ### Troubleshooting Connection Issues
 
@@ -99,7 +99,6 @@ Before starting an update, make sure your BlueBuzzah device is properly connecte
 3. Try a different USB port on your computer
 4. Unplug and replug the device
 5. Press the RESET button on your device (if available)
-6. See the full [Troubleshooting](Troubleshooting) guide for more help
 
 ## What's Next?
 
@@ -107,7 +106,6 @@ Now that you're set up, you're ready to update your device:
 
 1. **[User Guide](User-Guide)** - Follow the step-by-step update process
 2. **[Understanding Device Roles](User-Guide#understanding-device-roles)** - Learn about PRIMARY and SECONDARY devices
-3. **[Troubleshooting](Troubleshooting)** - If something goes wrong
 
 [1]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/blob/main/assets/download-windows.png?raw=true
 [2]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Updater_x64_en-US.msi "Download for Windows"
