@@ -32,7 +32,7 @@ BlueBuzzah Updater is a desktop application that helps you:
 
 - **[Getting Started](Getting-Started)** - Install and run your first update
 - **[User Guide](User-Guide)** - Step-by-step walkthrough
-- **[Understanding Device Roles](Understanding-Device-Roles)** - Frequently asked questions
+- **[Understanding Device Roles](Understanding-Device-Roles)** - Understanding primary vs secondary device roles
 
 ## System Requirements
 
