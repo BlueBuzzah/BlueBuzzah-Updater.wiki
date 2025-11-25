@@ -32,7 +32,6 @@ BlueBuzzah Updater is a desktop application that helps you:
 
 - **[Getting Started](Getting-Started)** - Install and run your first update
 - **[User Guide](User-Guide)** - Step-by-step walkthrough
-- **[Troubleshooting](Troubleshooting)** - Fix common issues
 - **[FAQ](FAQ)** - Frequently asked questions
 
 ## System Requirements
@@ -59,8 +58,6 @@ BlueBuzzah Updater is a desktop application that helps you:
 ## Need Help?
 
 - 📖 Start with the **[Getting Started](Getting-Started)** guide
-- 🔧 Having issues? Check **[Troubleshooting](Troubleshooting)**
-- ❓ Quick answers in **[FAQ](FAQ)**
 - 🐛 Found a bug? [Report it on GitHub](https://github.com/BlueBuzzah/BlueBuzzah-Updater/issues)
 
 ---
