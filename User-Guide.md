@@ -92,7 +92,6 @@ What To Do
 - Check USB connection
 - Verify device appears as `CIRCUITPY` or `BLUEBUZZAH` drive
 - Try unplugging and replugging the device
-- See Troubleshooting#device-not-detected
 
 ❓ Not sure which role to choose? See Understanding-Device-Roles for detailed guidance.
 
