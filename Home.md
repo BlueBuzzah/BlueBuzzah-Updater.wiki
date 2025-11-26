@@ -58,7 +58,7 @@ BlueBuzzah Updater is a desktop application that helps you:
 ## Need Help?
 
 - 📖 Start with the **[Getting Started](Getting-Started)** guide
-- 🐛 Found a bug? [Report it on GitHub](https://github.com/BlueBuzzah/BlueBuzzah-Updater/issues)
+- 🐛 Found a bug? [Report it on GitHub](https://github.com/BlueBuzzah/BlueBuzzah-Updater/issues/new)
 
 **License:** MIT
 
