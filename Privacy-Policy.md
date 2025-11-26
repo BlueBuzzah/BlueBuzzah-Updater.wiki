@@ -1,6 +1,7 @@
 # Privacy Policy
 
 **Effective Date:** November 1, 2025
+
 **Last Updated:** November 25, 2025
 
 BlueBuzzah Updater is committed to protecting your privacy. This policy explains our data practices in simple, clear terms.
