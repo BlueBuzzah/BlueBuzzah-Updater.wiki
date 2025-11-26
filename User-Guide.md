@@ -176,7 +176,7 @@ What To Do
     - You can perform another update if needed
     - Or close the application
 
-Post-Installation
+### Post-Installation
 
 Your device now has:
 - Latest firmware installed
