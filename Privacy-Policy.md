@@ -164,5 +164,3 @@ BlueBuzzah Updater is open source software. You can:
 ---
 
 **Summary:** BlueBuzzah Updater is designed with privacy as a core principle. Your data stays on your device. We don't track you, profile you, or collect information about you. The application only connects to GitHub to download public firmware releases.
-
-**Copyright © 2025 BlueBuzzah Partners. All rights reserved.**
