@@ -59,14 +59,13 @@ This guide will help you install and run BlueBuzzah Updater for the first time.
 
 When you launch BlueBuzzah Updater for the first time, you'll see:
 
-1. **Welcome screen** with the 4-step wizard:
-    - Step 1: Firmware Selection
-    - Step 2: Device Selection
-    - Step 3: Installation
-    - Step 4: Complete
+1. **Home screen** with two options:
+    - **Update Firmware** - Install new firmware on your devices
+    - **Configure Therapy** - Set up therapy profiles on your devices
 
 2. **The app will automatically**:
-    - Fetch available firmware versions
+    - Check for app updates (and prompt you to install if available)
+    - Fetch available firmware versions from GitHub
     - Prepare to detect your connected devices
 
 ## Connecting Your Device
@@ -76,36 +75,48 @@ Before starting an update, make sure your BlueBuzzah device is properly connecte
 ### Device Requirements
 
 **Your device must:**
-- Be a CircuitPython-compatible BlueBuzzah device
+- Be a BlueBuzzah device (Adafruit Feather nRF52840)
 - Be connected via USB cable
-- Appear as a `CIRCUITPY` drive on your computer
-- Contain a `boot_out.txt` file (automatically created by CircuitPython)
+- Be detected as a serial port by your computer
+
+The app uses DFU (Device Firmware Update) protocol to communicate with your device over the serial connection.
 
 ### How to Check Your Connection
 
 **Windows:**
-- Open **File Explorer**
-- Look for a drive labeled **CIRCUITPY** or **BLUEBUZZAH**
+- Open **Device Manager**
+- Look for a new entry under **Ports (COM & LPT)** when you connect your device
 
 **macOS:**
-- Open **Finder**
-- Look for a volume named **CIRCUITPY** or **BLUEBUZZAH** in the sidebar
+- The device will appear as a serial port (e.g., `/dev/cu.usbmodem*`)
+- The app auto-detects connected BlueBuzzah devices
 
 ### Troubleshooting Connection Issues
 
-**Device not showing up?**
-1. The device(s) must be powered on
-2. Try a different USB cable (some cables only provide power/charging)
+**Device not detected?**
+1. Ensure the device is powered on
+2. Try a different USB cable (some cables only provide power/charging, not data)
 3. Try a different USB port on your computer
 4. Unplug and replug the device
-5. Press the RESET button on your device (if available)
+5. Double-tap the RESET button to enter bootloader mode
+
+## Automatic App Updates
+
+BlueBuzzah Updater checks for updates automatically when you launch the app. If a new version is available:
+
+1. A dialog will appear showing the new version and release notes
+2. Click **"Download & Install"** to update
+3. The app will download the update, install it, and restart automatically
+
+You can dismiss the update dialog if you prefer to update later - the app will check again on next launch.
 
 ## What's Next?
 
-Now that you're set up, you're ready to update your device:
+Now that you're set up, you're ready to use BlueBuzzah Updater:
 
-1. **[User Guide](User-Guide)** - Follow the step-by-step update process
-2. **[Understanding Device Roles](User-Guide#understanding-device-roles)** - Learn about PRIMARY and SECONDARY devices
+1. **[User Guide](User-Guide)** - Follow the step-by-step firmware update process
+2. **[Therapy Profiles](Therapy-Profiles)** - Configure device stimulation profiles
+3. **[Understanding Device Roles](Understanding-Device-Roles)** - Learn about PRIMARY and SECONDARY devices
 
 [1]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/blob/main/assets/download-windows.png?raw=true
 [2]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Updater_x64_en-US.msi "Download for Windows"

@@ -3,9 +3,18 @@
 This guide walks you through the complete process of updating your BlueBuzzah device firmware
 using the 4-step wizard.
 
+## Home Screen
+
+When you launch BlueBuzzah Updater, you'll see the home screen with two options:
+
+- **Update Firmware** - Install new firmware on your devices
+- **Configure Therapy** - Set up therapy profiles on your devices (see [Therapy Profiles](Therapy-Profiles))
+
+Select **Update Firmware** to proceed with the firmware update wizard.
+
 ## Overview
 
-The BlueBuzzah Updater uses a simple wizard interface:
+The firmware update wizard uses a simple 4-step interface:
 
 ```mermaid
 graph LR
@@ -24,9 +33,9 @@ Each step is designed to be simple and intuitive. You cannot skip steps, but you
 
 Make sure you have:
 
-- BlueBuzzah Updater installed (Getting-Started#installation)
+- BlueBuzzah Updater installed ([Getting Started](Getting-Started))
 - Your BlueBuzzah device(s) connected via USB
-- Device(s) mounted as CIRCUITPY drive
+- Device(s) detected as serial ports by your computer
 - Internet connection (to download firmware)
 
 ### Step 1: Firmware Selection
@@ -67,7 +76,7 @@ In this step, you'll see all connected BlueBuzzah devices and assign roles.
 
 What You'll See
 
-- List of detected devices with their mount points
+- List of detected devices with their serial port connections
 - Device information including name and connection status
 - Role dropdown for each device (PRIMARY or SECONDARY)
 
@@ -75,14 +84,14 @@ What To Do
 
 1. Verify your device(s) are detected
     - Connected devices appear automatically
-    - Each device shows its mount point (e.g., /Volumes/CIRCUITPY on macOS or D: on Windows)
+    - Each device shows its serial port (e.g., `/dev/cu.usbmodem*` on macOS or `COM*` on Windows)
 2. Assign device role(s)
 
-2. For one device:
+    For one device:
     - Select PRIMARY or SECONDARY from the dropdown
     - PRIMARY is recommended for single-device setups
 
-  For two devices:
+    For two devices:
     - Assign one device as PRIMARY
     - Assign the other device as SECONDARY
     - Both roles must be different
@@ -92,11 +101,11 @@ What To Do
 > [!WARNING]
 > Device Not Showing Up?
 > - Check USB connection
-> - Verify device appears as `CIRCUITPY` or `BLUEBUZZAH` drive
 > - Try unplugging and replugging the device
+> - Double-tap the RESET button to enter bootloader mode
 
 > [!NOTE]
-> Not sure which role to choose? See Understanding-Device-Roles for detailed guidance.
+> Not sure which role to choose? See [Understanding Device Roles](Understanding-Device-Roles) for detailed guidance.
 
 ### Step 3: Installation
 
@@ -107,32 +116,36 @@ What You'll See
 For each device:
 - Overall progress bar (0-100%)
 - Current stage indicator:
-    - 🔄 Downloading - Preparing firmware (if not cached)
-    - 🗑️ Wiping - Removing old firmware files
-    - 📋 Copying - Installing new firmware files
-    - ⚙️ Configuring - Writing configuration files
-    - ✅ Complete - Device successfully updated
+    - 📥 **Downloading** - Preparing firmware (if not cached)
+    - 🔧 **Preparing** - Setting up firmware files for installation
+    - 📋 **Copying** - Transferring firmware to the device via DFU
+    - ⚙️ **Configuring** - Writing configuration files
+    - ✅ **Validating** - Verifying successful installation
+    - ✅ **Complete** - Device successfully updated
 - Current file being processed (during copying stage)
 - Real-time log of installation steps
 
 What Happens
 
-The updater performs these steps automatically:
+The updater performs these steps automatically using the DFU (Device Firmware Update) protocol:
 
-1. Download firmware (20% progress)
+1. **Download firmware**
     - Downloads from GitHub if not already cached
-    - Extracts firmware files
-2. Wipe old firmware (per device)
-    - Safely removes old firmware files
-    - Preserves important system files
-3. Copy new firmware (per device)
-    - Transfers all firmware files to the device
-    - Shows each file as it's copied
+    - Extracts and prepares firmware files
+2. **Prepare installation** (per device)
+    - Enters device bootloader mode
+    - Establishes DFU communication
+3. **Copy firmware** (per device)
+    - Transfers firmware to the device over serial
+    - Shows progress as data is sent
     - Most time-consuming step
-4. Write configuration (per device)
-    - Creates config.py with the assigned role
-    - Adds device-specific settings
-5. Complete
+4. **Configure device** (per device)
+    - Creates settings.json with the assigned role
+    - Adds device-specific configuration
+5. **Validate** (per device)
+    - Verifies firmware was installed correctly
+    - Activates the new firmware
+6. **Complete**
     - All devices updated successfully
     - Automatically proceeds to success screen
 
@@ -144,8 +157,7 @@ During Installation
 - The "Back" button is disabled during installation
 
 ⏱️ How long does it take?
-Typical installation takes 2-5 minutes per device, depending on firmware size and USB connection
-  speed.
+Typical installation takes 2-5 minutes per device, depending on firmware size and USB connection speed.
 
 ### Step 4: Complete
 
@@ -165,15 +177,16 @@ What To Do
 1. Review the summary
     - Confirm the correct firmware version was installed
     - Verify device roles are correct
-2. Safely disconnect your device(s)
-    - macOS: Eject the `BLUEBUZZAH` drive before unplugging
-    - Windows: Use "Safely Remove Hardware" before unplugging
+2. Disconnect your device(s)
+    - You can safely unplug your devices after the update completes
+    - The firmware has been written and activated
 3. Test your device(s)
-    - Reconnect power to your device
+    - Power on your device
     - Verify the new firmware is working correctly
     - Test PRIMARY/SECONDARY communication (if using two devices)
-4. Click "Finish" to return to the start
+4. Click "Finish" to return to the home screen
     - You can perform another update if needed
+    - Or configure therapy profiles
     - Or close the application
 
 ### Post-Installation
@@ -190,6 +203,12 @@ Your device now has:
 > - Always use the latest firmware unless you have a specific reason to use an older version
 > - Keep devices plugged in throughout the entire update process
 > - Update both devices in a pair at the same time to ensure they're running the same firmware version
-> - Eject safely - Always eject the `BLUEBUZZAH` drive before unplugging
 > - Test after updating - Verify your device works correctly after each firmware update
 > - Note your roles - Remember which physical device is PRIMARY and which is SECONDARY
+> - Configure therapy profiles after firmware update if you want to customize stimulation patterns
+
+## Related Documentation
+
+- **[Therapy Profiles](Therapy-Profiles)** - Configure stimulation profiles on your devices
+- **[Understanding Device Roles](Understanding-Device-Roles)** - Learn about PRIMARY and SECONDARY roles
+- **[Getting Started](Getting-Started)** - Installation and first-time setup

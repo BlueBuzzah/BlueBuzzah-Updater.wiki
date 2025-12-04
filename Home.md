@@ -23,16 +23,19 @@ Get the latest version for your operating system:
 BlueBuzzah Updater is a desktop application that helps you:
 
 - **Update firmware** on your BlueBuzzah devices
+- **Configure therapy profiles** to customize stimulation patterns
 - **Auto-detect** connected devices automatically
 - **Configure device roles** (PRIMARY/SECONDARY) for dual-device setups
 - **Track progress** with real-time installation updates
 - **Download firmware** directly from official GitHub releases
+- **Stay up-to-date** with automatic app updates
 
 ## Quick Links
 
 - **[Getting Started](Getting-Started)** - Install and run your first update
-- **[User Guide](User-Guide)** - Step-by-step walkthrough
-- **[Understanding Device Roles](Understanding-Device-Roles)** - Understanding primary vs secondary device roles
+- **[User Guide](User-Guide)** - Firmware update step-by-step walkthrough
+- **[Therapy Profiles](Therapy-Profiles)** - Configure stimulation profiles
+- **[Understanding Device Roles](Understanding-Device-Roles)** - PRIMARY vs SECONDARY device configuration
 
 ## System Requirements
 
@@ -42,13 +45,15 @@ BlueBuzzah Updater is a desktop application that helps you:
 | **macOS** | macOS 10.15+ (Universal Binary: Intel & Apple Silicon) |
 
 **Device Requirements:**
-- BlueBuzzah device (Powered by Adafruit Feather Express board)
-- USB connection(s)
+- BlueBuzzah device (Adafruit Feather nRF52840)
+- USB cable connection
 
 ## Key Features at a Glance
 
 - **4-Step Wizard**: Intuitive workflow from firmware selection to completion
-- **Automatic Updates**: Fetches latest firmware from GitHub automatically
+- **Therapy Profiles**: Configure devices with REGULAR, NOISY, HYBRID, or GENTLE profiles
+- **Automatic Firmware Fetching**: Downloads latest firmware from GitHub automatically
+- **Automatic App Updates**: Keeps the updater itself current with the latest version
 - **Dual-Device Support**: Update up to 2 devices simultaneously
 - **Role Configuration**: Automatic PRIMARY/SECONDARY device role assignment
 - **Modern Interface**: Clean, dark-themed UI with real-time progress tracking

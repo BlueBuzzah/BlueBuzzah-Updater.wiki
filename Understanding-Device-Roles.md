@@ -115,3 +115,9 @@ When you reach Step 2: Device Selection in the updater:
     - Second device: Select the other role (e.g., SECONDARY)
     - Both dropdowns available for easy assignment
 3. Click "Next" to proceed to installation
+
+## Related Documentation
+
+- **[User Guide](User-Guide)** - Complete firmware update walkthrough
+- **[Therapy Profiles](Therapy-Profiles)** - Configure stimulation profiles on your devices
+- **[Getting Started](Getting-Started)** - Installation and first-time setup
