@@ -22,7 +22,7 @@ Get the latest version for your operating system:
 
 BlueBuzzah Updater is a desktop application that helps you:
 
-- **Update firmware** on your BlueBuzzah CircuitPython devices
+- **Update firmware** on your BlueBuzzah devices
 - **Auto-detect** connected devices automatically
 - **Configure device roles** (PRIMARY/SECONDARY) for dual-device setups
 - **Track progress** with real-time installation updates
@@ -42,9 +42,8 @@ BlueBuzzah Updater is a desktop application that helps you:
 | **macOS** | macOS 10.15+ (Universal Binary: Intel & Apple Silicon) |
 
 **Device Requirements:**
-- CircuitPython-compatible BlueBuzzah device
-- Device mounted as `BLUEBUZZAH` or `CIRCUITPY` volume
-- USB connection
+- BlueBuzzah device (Powered by Adafruit Feather Express board)
+- USB connection(s)
 
 ## Key Features at a Glance
 
