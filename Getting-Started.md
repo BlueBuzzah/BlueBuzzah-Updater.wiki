@@ -12,7 +12,7 @@ This guide will help you install and run BlueBuzzah Updater for the first time.
 
 2. **Run the installer**
 
-   - Double-click the downloaded `.msi` file
+   - Double-click the downloaded `.exe` file
    - You may see a Windows security warning (see below)
 
 3. **Handle security warning** (if shown):
