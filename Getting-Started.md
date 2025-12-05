@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will help you install and run BlueBuzzah Updater for the first time.
 
 ## Installation
