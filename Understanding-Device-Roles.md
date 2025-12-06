@@ -33,13 +33,6 @@ graph LR
 2. **SECONDARY listens** - Receives and responds
 3. **Synchronized operation** - Both devices work in coordination
 
-## Single Device Setups
-
-**Updating only one device?**
-- You can choose either PRIMARY or SECONDARY role
-- For single-device setups, PRIMARY is required
-- The device will work independently without needing a paired device
-
 ## Dual Device Setups
 
 **Updating two devices at once?**
