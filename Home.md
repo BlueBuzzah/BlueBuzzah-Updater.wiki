@@ -42,7 +42,7 @@ BlueBuzzah Updater is a desktop application that helps you:
 | Platform | Requirements |
 |----------|-------------|
 | **Windows** | Windows 10/11 (64-bit) |
-| **macOS** | macOS 10.15+ (Universal Binary: Intel & Apple Silicon) |
+| **macOS** | macOS 10.13+ (Universal Binary: Intel & Apple Silicon) |
 
 **Device Requirements:**
 - BlueBuzzah device (Adafruit Feather nRF52840)
