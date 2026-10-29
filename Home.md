@@ -10,14 +10,6 @@ Get the latest version for your operating system:
 
 [![Download for Windows][1]][2] [![Download for macOS][3]][4]
 
-> [!WARNING]  
-> **Windows Security Notice**
->
-> Windows releases are not currently code-signed. You may see a security warning on first run:
-> - Click **"More info"** → **"Run anyway"** to proceed
->
-> Code signing will be added in future releases.
-
 ## What is BlueBuzzah Updater?
 
 BlueBuzzah Updater is a desktop application that helps you:
@@ -45,18 +37,18 @@ BlueBuzzah Updater is a desktop application that helps you:
 | **macOS** | macOS 10.13+ (Universal Binary: Intel & Apple Silicon) |
 
 **Device Requirements:**
-- BlueBuzzah device (Adafruit Feather nRF52840)
-- USB cable connection
+- BlueBuzzah device: v2 (Adafruit Feather nRF52840) or v3 (PentaBuzzer, Seeed XIAO ESP32-S3)
+- USB data cable connection
 
 ## Key Features at a Glance
 
-- **4-Step Wizard**: Intuitive workflow from firmware selection to completion
-- **Therapy Profiles**: Configure devices with REGULAR, NOISY, HYBRID, or GENTLE profiles
+- **Guided Pages**: One page each for updating firmware and configuring devices, from device selection to completion
+- **Therapy Profiles**: Configure devices with Regular, Noisy, Hybrid, Gentle, or Custom profiles
 - **Automatic Firmware Fetching**: Downloads latest firmware from GitHub automatically
 - **Automatic App Updates**: Keeps the updater itself current with the latest version
-- **Dual-Device Support**: Update up to 2 devices simultaneously
+- **Dual-Device Support**: Update up to 2 devices of the same hardware version in one run
 - **Role Configuration**: Automatic PRIMARY/SECONDARY device role assignment
-- **Modern Interface**: Clean, dark-themed UI with real-time progress tracking
+- **Modern Interface**: Light, dark and high-contrast themes with real-time progress tracking
 - **Cross-Platform**: Native apps for both Windows and macOS
 
 ## Need Help?

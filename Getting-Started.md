@@ -11,22 +11,13 @@ This guide will help you install and run BlueBuzzah Updater for the first time.
 2. **Run the installer**
 
    - Double-click the downloaded `.exe` file
-   - You may see a Windows security warning (see below)
 
-3. **Handle security warning** (if shown):
+3. **Follow the installation wizard**
 
-   - Click **"More info"**
-   - Click **"Run anyway"**
-   - This warning appears because the app is not yet code-signed
-   - The installer is safe - code signing will be added in future releases
-
-4. **Follow the installation wizard**
-
-   - Accept the license agreement
    - Choose installation location (default is recommended)
    - Click **"Install"**
 
-5. **Launch the application**
+4. **Launch the application**
    - Find "BlueBuzzah Updater" in your Start Menu
    - Or double-click the desktop shortcut (if created)
 
@@ -51,28 +42,23 @@ This guide will help you install and run BlueBuzzah Updater for the first time.
 
    - Open **Applications** folder
    - Double-click **BlueBuzzah Updater**
-   - On first launch, you may need to:
-     - Right-click → **Open** (if Gatekeeper blocks it)
+   - On first launch, macOS may ask you to confirm opening an app downloaded from the internet:
      - Click **"Open"** in the security dialog
-
-5. **Grant permissions** (if prompted):
-   - The app may request disk access to detect devices
-   - Go to **System Settings** → **Privacy & Security** → **Full Disk Access**
-   - Enable access for BlueBuzzah Updater
 
 ## First Launch
 
 When you launch BlueBuzzah Updater for the first time, you'll see:
 
-1. **Home screen** with two options:
+1. **A sidebar** with three sections:
 
-   - **Update Firmware** - Install new firmware on your devices
-   - **Configure Therapy** - Set up therapy profiles on your devices
+   - **Firmware** - Install new firmware on your devices (the app opens here)
+   - **Configure** - Set up therapy profiles on your devices
+   - **Settings** - Choose a theme and check the app version
 
 2. **The app will automatically**:
    - Check for app updates (and prompt you to install if available)
    - Fetch available firmware versions from GitHub
-   - Prepare to detect your connected devices
+   - Look for your connected devices
 
 ## Connecting Your Device(s)
 
@@ -82,11 +68,11 @@ Before starting an update, make sure your BlueBuzzah device is properly connecte
 
 **Your device must:**
 
-- Be a BlueBuzzah device (Adafruit Feather nRF52840)
-- Be connected via USB cable
+- Be a BlueBuzzah device: v2 (Adafruit Feather nRF52840) or v3 (PentaBuzzer, Seeed XIAO ESP32-S3)
+- Be connected via USB data cable
 - Be detected as a serial port by your computer
 
-The app uses DFU (Device Firmware Update) protocol to communicate with your device over the serial connection.
+The app updates v2 devices with the Nordic DFU (Device Firmware Update) protocol and v3 devices through the ESP32-S3 bootloader, both over the serial connection. It detects which hardware you have and picks the right firmware.
 
 ### How to Check Your Connection
 
@@ -108,17 +94,18 @@ The app uses DFU (Device Firmware Update) protocol to communicate with your devi
 2. Try a different USB cable (some cables only provide power/charging, not data)
 3. Try a different USB port on your computer
 4. Unplug and replug the device
-5. Double-tap the RESET button to enter bootloader mode
+5. Select **Rescan** (or press ⌘R on macOS, Ctrl+R on Windows)
+6. On a v2 device, double-tap the RESET button to enter bootloader mode
 
 ## Automatic App Updates
 
 BlueBuzzah Updater checks for updates automatically when you launch the app. If a new version is available:
 
-1. A dialog will appear showing the new version and release notes
-2. Click **"Download & Install"** to update
+1. A dialog titled **A New BlueBuzzah Updater Is Ready** will appear showing the new version and release notes
+2. Click **"Install and Restart"** to update
 3. The app will download the update, install it, and restart automatically
 
-You can dismiss the update dialog if you prefer to update later - the app will check again on next launch.
+You can select **"Not Now"** if you prefer to update later - the app will check again on next launch. You can also check any time with **Check for Updates** in **Settings**. The dialog doesn't appear while a flash or setup is running.
 
 ## What's Next?
 
@@ -129,7 +116,7 @@ Now that you're set up, you're ready to use BlueBuzzah Updater:
 3. **[Understanding Device Roles](Understanding-Device-Roles)** - Learn about PRIMARY and SECONDARY devices
 
 [1]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/blob/main/assets/download-windows.png?raw=true
-[2]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Updater_x64_en-US.msi "Download for Windows"
+[2]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Updater_x64_en-US.exe "Download for Windows"
 [3]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/blob/main/assets/download-macos.png?raw=true
-[4]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Update
+[4]: https://github.com/BlueBuzzah/BlueBuzzah-Updater/releases/latest/download/BlueBuzzah_Updater_universal.dmg "Download for macOS"
 [5]: assets/macos-dmg.png "Drag to Applications"
